@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | TBGN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/index.css">
+</head>
+<body class="bg-charcoal text-off-white font-sans selection:bg-gold selection:text-charcoal selection:bg-gold selection:text-charcoal">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-transparent h-20 flex items-center">
+        <div class="max-w-7xl mx-auto px-12 w-full flex justify-between items-center h-full">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 border border-gold flex items-center justify-center rounded-sm group-hover:bg-gold transition-all duration-500">
+                    <span class="text-gold group-hover:text-black font-serif font-bold text-xl">T</span>
+                </div>
+                <span class="text-lg font-bold tracking-tight uppercase">True Believers <span class="text-gold">Gathering</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-10 text-xs font-bold uppercase tracking-widest text-white/70">
+                <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                <a href="books.html" class="hover:text-white transition-colors">Books</a>
+                <a href="sermons.html" class="hover:text-white transition-colors">Sermons</a>
+                <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <button class="hidden md:block btn-outline">
+                Cart (0)
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-6 pt-48 pb-32">
+        
+        <div class="grid md:grid-cols-2 gap-16 lg:gap-24 items-start">
+            <!-- Left: Product Image -->
+            <div class="fade-in">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gold/10 blur opacity-30 group-hover:opacity-100 transition-opacity duration-1000"></div>
+                    <div class="aspect-[3/4] glass p-8 relative z-10 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop" alt="Book Cover" class="w-full h-auto rounded-sm shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+                    </div>
+                </div>
+                
+                <div class="mt-8 grid grid-cols-4 gap-4">
+                    <div class="glass p-2 cursor-pointer border-gold/40">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop" class="w-full aspect-square object-cover opacity-60 hover:opacity-100">
+                    </div>
+                    <div class="glass p-2 cursor-pointer border-white/5">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop" class="w-full aspect-square object-cover opacity-60 hover:opacity-100">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Product Info -->
+            <div class="fade-in" style="transition-delay: 200ms;">
+                <div class="mb-8">
+                    <nav class="flex space-x-4 mb-8 text-[10px] uppercase tracking-[0.2em] text-white/30 font-bold">
+                        <a href="books.html" class="hover:text-gold transition-colors">Books</a>
+                        <span>/</span>
+                        <span class="text-gold">Theology</span>
+                    </nav>
+                    <h1 class="text-6xl md:text-7xl font-light leading-[0.9] mb-4">The Path to <br/> <span class="font-serif italic text-gold">True Peace</span></h1>
+                    <p class="text-white/40 italic mb-8">By Pastor John Doe</p>
+                    
+                    <div class="flex items-center space-x-6 mb-12">
+                        <span class="text-4xl font-bold">$19.99</span>
+                        <span class="text-white/20 line-through text-lg">$25.00</span>
+                        <div class="px-3 py-1 bg-gold/10 text-gold text-[10px] font-bold uppercase tracking-widest rounded-sm">Save 20%</div>
+                    </div>
+
+                    <p class="text-white/50 text-sm md:text-base leading-relaxed mb-12 max-w-xl">
+                        In this profound exploration of biblical tranquility, Pastor John Doe delves into the spiritual mechanics of peace that surpasses all understanding. This book serves as a roadmap for believers navigating through the storms of modern life.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button class="btn-gold !py-4 flex-1">Buy Now</button>
+                            <button class="btn-outline !py-4 flex-1">Add to Cart</button>
+                        </div>
+                        <p class="text-[10px] text-center text-white/20 uppercase tracking-widest leading-loose font-bold">Secure checkout • Instant ebook access • Worldwide shipping</p>
+                    </div>
+                </div>
+
+                <!-- Product Features -->
+                <div class="pt-12 border-t border-white/5 space-y-8">
+                    <div class="flex items-start space-x-6 group">
+                        <div class="text-gold mt-1 transition-transform group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></div>
+                        <div>
+                            <h4 class="font-bold text-[10px] text-gold uppercase tracking-widest mb-1">Premium Hardcover</h4>
+                            <p class="text-[10px] text-white/40 uppercase tracking-widest">320 pages of high-quality paper with gold-stamped covers.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-6 group">
+                        <div class="text-gold mt-1 transition-transform group-hover:scale-110"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon></svg></div>
+                        <div>
+                            <h4 class="font-bold text-[10px] text-gold uppercase tracking-widest mb-1">Audiobook Included</h4>
+                            <p class="text-[10px] text-white/40 uppercase tracking-widest">Includes a digital redemption code for the full audiobook version.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Section -->
+        <section class="mt-40 border-t border-white/5 pt-20">
+            <h2 class="text-3xl font-serif mb-12">Recommended <span class="text-gold italic">Reading</span></h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Related 1 -->
+                <a href="details.html" class="glass p-4 group card-hover">
+                    <div class="aspect-[3/4] overflow-hidden rounded-sm mb-6 bg-black/40 relative">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700">
+                    </div>
+                    <h5 class="text-gold text-[10px] uppercase tracking-widest mb-1 font-bold">Mary Jane</h5>
+                    <h4 class="font-serif text-lg group-hover:text-gold transition-colors">Living in the Light</h4>
+                </a>
+                <!-- Related 2 -->
+                <a href="details.html" class="glass p-4 group card-hover">
+                    <div class="aspect-[3/4] overflow-hidden rounded-sm mb-6 bg-black/40 relative">
+                        <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700">
+                    </div>
+                    <h5 class="text-gold text-[10px] uppercase tracking-widest mb-1 font-bold">Sarah Williams</h5>
+                    <h4 class="font-serif text-lg group-hover:text-gold transition-colors">Spirit & Truth</h4>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-20 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <span class="text-white/20 text-xs">© 2026 TBGN Ministry. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script type="module" src="/js/script.js"></script>
+</body>
+</html>

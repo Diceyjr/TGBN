@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TBGN | True Believers Gathering Network</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/index.css">
+</head>
+<body class="bg-charcoal text-off-white font-sans selection:bg-gold selection:text-charcoal">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-transparent h-20 flex items-center">
+        <div class="max-w-7xl mx-auto px-12 w-full flex justify-between items-center h-full">
+            <a href="/" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 border border-gold flex items-center justify-center rounded-sm group-hover:bg-gold transition-all duration-500">
+                    <span class="text-gold group-hover:text-black font-serif font-bold text-xl">T</span>
+                </div>
+                <span class="text-lg font-bold tracking-tight uppercase">True Believers <span class="text-gold">Gathering</span></span>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center space-x-10 text-xs font-bold uppercase tracking-widest text-white/70">
+                <a href="index.html" class="text-white border-b border-gold">Home</a>
+                <a href="books.html" class="hover:text-white transition-colors">Books</a>
+                <a href="sermons.html" class="hover:text-white transition-colors">Sermons</a>
+                <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <!-- CTA Button -->
+            <button class="hidden md:block btn-gold">
+                Get Started
+            </button>
+
+            <!-- Mobile Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[90vh] flex items-center overflow-hidden pt-20">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-[-100px] right-[-100px] w-[400px] h-[400px] bg-gold opacity-10 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-50px] left-[-50px] w-[300px] h-[300px] bg-white opacity-5 rounded-full blur-[100px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-12 w-full relative z-10 flex flex-col pt-12">
+            <div class="fade-in max-w-2xl mb-16">
+                <span class="text-gold uppercase tracking-[0.4em] text-[10px] font-bold mb-4 block">Digital Christian Network (TBGN)</span>
+                <h1 class="text-7xl md:text-8xl font-light leading-none mb-8">
+                    Grow Spiritually <br/>
+                    <span class="font-serif italic text-gold">Anywhere</span>
+                </h1>
+                <p class="text-white/50 text-sm md:text-base leading-relaxed mb-10 max-w-xl">
+                    Access a curated library of spirit-filled sermons and premium Christian literature. Join the network of believers dedicated to deepening their walk with Christ.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="books.html" class="btn-white">Browse Books</a>
+                    <a href="sermons.html" class="btn-outline">Watch Sermons</a>
+                </div>
+            </div>
+            
+            <!-- Featured Grid -->
+            <div class="grid grid-cols-12 gap-6 fade-in" style="transition-delay: 200ms;">
+                <!-- Featured Book Card -->
+                <div class="col-span-12 md:col-span-5 glass p-6 flex gap-6 group hover:translate-y-[-4px] transition-all duration-500">
+                    <div class="w-32 h-44 bg-[#1a1a1a] border border-white/10 rounded-lg shadow-2xl relative overflow-hidden flex flex-col items-center justify-center p-4">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-gold/20 to-transparent"></div>
+                        <span class="text-[8px] uppercase tracking-widest text-gold mb-2">Premium E-Book</span>
+                        <span class="text-center font-serif text-sm italic">The Path of <br/>Grace</span>
+                        <div class="mt-auto w-8 h-[1px] bg-white/30"></div>
+                    </div>
+                    <div class="flex flex-col justify-center flex-1">
+                        <span class="text-[10px] text-gold font-bold uppercase tracking-widest mb-1">Featured Publication</span>
+                        <h3 class="text-xl font-bold mb-2">The Path of Grace</h3>
+                        <p class="text-xs text-white/40 mb-4">By Pastor David John. Discover the transformative power of favor.</p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <span class="text-lg font-bold">$19.99</span>
+                            <button class="px-4 py-2 border border-gold text-gold text-[10px] uppercase font-bold hover:bg-gold hover:text-black transition-colors">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Latest Sermon Card -->
+                <div class="col-span-12 md:col-span-7 glass p-6 flex flex-col group cursor-pointer hover:translate-y-[-4px] transition-all duration-500">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-[10px] text-gold font-bold uppercase tracking-widest text-[#D4AF37]">Latest Sermon</span>
+                        <span class="text-[10px] text-white/40">Free Content</span>
+                    </div>
+                    <div class="flex-1 relative rounded-xl overflow-hidden min-h-[160px]">
+                        <img src="https://images.unsplash.com/photo-1544427928-c49cdfebf194?q=80&w=1000&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-60 transition-all duration-700">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-300"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 rounded-full border border-white/30 bg-white/10 backdrop-blur-md flex items-center justify-center transition-transform group-hover:scale-110">
+                                <div class="w-0 h-0 border-t-[8px] border-t-transparent border-l-[12px] border-l-white border-b-[8px] border-b-transparent ml-1"></div>
+                            </div>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black to-transparent">
+                            <h4 class="text-2xl font-bold">Victory Through Faith</h4>
+                            <div class="flex items-center gap-4 text-xs text-white/60 mt-1">
+                                <span>Speaker: Rev. Sarah Mitchell</span>
+                                <span>•</span>
+                                <span>Duration: 42:15</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Why Choose Us -->
+    <section class="py-32 relative">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-24 fade-in">
+            <h2 class="text-5xl md:text-6xl font-light italic mb-4">The TBGN <span class="not-italic text-gold">Experience</span></h2>
+            <p class="text-white/40 tracking-widest uppercase text-xs font-bold">Spiritual Growth in a Digital Age</p>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+            <div class="p-8 glass card-hover fade-in" style="transition-delay: 100ms;">
+                <div class="text-gold mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M8 7h6"></path><path d="M8 11h8"></path></svg>
+                </div>
+                <h3 class="text-xl mb-4 font-serif">Spirit-filled Teachings</h3>
+                <p class="text-white/50 leading-relaxed text-sm">Deep theological insights and practical spiritual guidance from seasoned ministers.</p>
+            </div>
+
+            <div class="p-8 glass card-hover fade-in" style="transition-delay: 200ms;">
+                <div class="text-gold mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line><line x1="12" y1="8" x2="12" y2="16"></line></svg>
+                </div>
+                <h3 class="text-xl mb-4 font-serif">Instant Access</h3>
+                <p class="text-white/50 leading-relaxed text-sm">Purchase and download ebooks instantly to start your study journey without delay.</p>
+            </div>
+
+            <div class="p-8 glass card-hover fade-in" style="transition-delay: 300ms;">
+                <div class="text-gold mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                </div>
+                <h3 class="text-xl mb-4 font-serif">Free Audio Library</h3>
+                <p class="text-white/50 leading-relaxed text-sm">Hundreds of hours of free sermon content available for streaming anywhere.</p>
+            </div>
+
+            <div class="p-8 glass card-hover fade-in" style="transition-delay: 400ms;">
+                <div class="text-gold mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                </div>
+                <h3 class="text-xl mb-4 font-serif">Mobile Optimized</h3>
+                <p class="text-white/50 leading-relaxed text-sm">Take TBGN with you on the go with a seamless mobile-first browsing experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Books -->
+    <section class="py-32">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row md:items-end justify-between mb-16 fade-in">
+            <div class="mb-8 md:mb-0">
+                <h2 class="text-5xl md:text-6xl font-light italic mb-4">Latest <span class="not-italic text-gold">Publications</span></h2>
+                <p class="text-white/40 tracking-widest uppercase text-xs font-bold">Premium Selection for Your Library</p>
+            </div>
+            <a href="books.html" class="text-gold flex items-center hover:underline italic font-serif text-lg">
+                View all books
+                <svg class="ml-2 w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+            <!-- Book 1 -->
+            <div class="group fade-in glass p-6 card-hover">
+                <div class="aspect-[3/4] mb-8 overflow-hidden rounded-sm relative">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop" alt="Book Cover" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                </div>
+                <h4 class="text-gold text-[10px] tracking-widest uppercase mb-2 font-bold">Theology & Life</h4>
+                <h3 class="text-2xl font-serif mb-4">The Path to True Peace</h3>
+                <div class="flex justify-between items-center">
+                    <span class="text-gold text-lg font-bold">$19.99</span>
+                    <a href="details.html" class="btn-gold !py-2 !px-4">Buy Now</a>
+                </div>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="group fade-in glass p-6 card-hover" style="transition-delay: 150ms;">
+                <div class="aspect-[3/4] mb-8 overflow-hidden rounded-sm relative">
+                    <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?q=80&w=1000&auto=format&fit=crop" alt="Book Cover" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                </div>
+                <h4 class="text-gold text-[10px] tracking-widest uppercase mb-2 font-bold">Spiritual Growth</h4>
+                <h3 class="text-2xl font-serif mb-4">Living in the Light</h3>
+                <div class="flex justify-between items-center">
+                    <span class="text-gold text-lg font-bold">$14.50</span>
+                    <a href="details.html" class="btn-gold !py-2 !px-4">Buy Now</a>
+                </div>
+            </div>
+
+            <!-- Book 3 -->
+            <div class="group fade-in glass p-6 card-hover" style="transition-delay: 300ms;">
+                <div class="aspect-[3/4] mb-8 overflow-hidden rounded-sm relative">
+                    <img src="https://images.unsplash.com/photo-1491841573634-28140fc7ced7?q=80&w=1000&auto=format&fit=crop" alt="Book Cover" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                </div>
+                <h4 class="text-gold text-[10px] tracking-widest uppercase mb-2 font-bold">Biblical Study</h4>
+                <h3 class="text-2xl font-serif mb-4">Ancient Truths Renewed</h3>
+                <div class="flex justify-between items-center">
+                    <span class="text-gold text-lg font-bold">$24.99</span>
+                    <a href="details.html" class="btn-gold !py-2 !px-4">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-32 bg-gold/5">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="mb-12 text-gold">
+                <svg class="mx-auto w-12 h-12" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H16.017C14.9124 8 14.017 7.10457 14.017 6V5C14.017 3.89543 14.9124 3 16.017 3H19.017C21.2261 3 23.017 4.79086 23.017 7V15C23.017 18.3137 20.3307 21 17.017 21H14.017ZM1.017 21L1.017 18C1.017 16.8954 1.91243 16 3.017 16H6.017C6.56928 16 7.017 15.5523 7.017 15V9C7.017 8.44772 6.56928 8 6.017 8H3.017C1.91243 8 1.017 7.10457 1.017 6V5C1.017 3.89543 1.91243 3 3.017 3H6.017C8.22614 3 10.017 4.79086 10.017 7V15C10.017 18.3137 7.33071 21 4.017 21H1.017Z"></path></svg>
+            </div>
+            <p class="text-3xl md:text-4xl font-serif italic mb-12 leading-relaxed fade-in">
+                "TBGN has transformed my daily spiritual walk. Having access to such deep theological books along side free spirit-filled sermons is a blessing I didn't know I needed."
+            </p>
+            <div class="fade-in">
+                <span class="block text-gold uppercase tracking-[0.2em] font-medium text-sm mb-1">Evangelist Sarah Williams</span>
+                <span class="text-white/30 text-xs">Dallas, Texas</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+            <div class="col-span-2">
+                <a href="/" class="flex items-center space-x-3 mb-8">
+                    <div class="w-8 h-8 border border-gold flex items-center justify-center rounded-full">
+                        <span class="text-gold font-serif font-bold text-lg">T</span>
+                    </div>
+                    <span class="text-lg tracking-[0.2em] font-serif font-medium uppercase">TBGN</span>
+                </a>
+                <p class="text-white/40 max-w-sm mb-8 leading-relaxed">
+                    True Believers Gathering Network is a digital christian platform dedicated to equipping the saints through literature and the spoken word.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-white/40 hover:text-gold transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                    <a href="#" class="text-white/40 hover:text-gold transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                    <a href="#" class="text-white/40 hover:text-gold transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white uppercase tracking-widest text-xs font-bold mb-8">Navigation</h4>
+                <ul class="space-y-4">
+                    <li><a href="index.html" class="text-white/40 hover:text-gold text-sm transition-colors">Home</a></li>
+                    <li><a href="books.html" class="text-white/40 hover:text-gold text-sm transition-colors">Books</a></li>
+                    <li><a href="sermons.html" class="text-white/40 hover:text-gold text-sm transition-colors">Sermons</a></li>
+                    <li><a href="contact.html" class="text-white/40 hover:text-gold text-sm transition-colors">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white uppercase tracking-widest text-xs font-bold mb-8">Contact</h4>
+                <ul class="space-y-4">
+                    <li class="text-white/40 text-sm">info@tbgn-ministry.org</li>
+                    <li class="text-white/40 text-sm">+1 (555) 000-1111</li>
+                    <li class="text-white/40 text-sm leading-relaxed">123 Faith Avenue, Glory City, TX 75001</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <span class="text-white/20 text-xs">© 2026 TBGN Ministry. All rights reserved.</span>
+            <div class="flex space-x-8">
+                <a href="#" class="text-white/20 text-xs hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="text-white/20 text-xs hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/js/script.js"></script>
+</body>
+</html>
